@@ -1,0 +1,6 @@
+out/
+work/frames/
+work/seg_*.mp4
+work/check_*.png
+work/shot_*.png
+work/concat.txt
